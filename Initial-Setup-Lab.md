@@ -125,4 +125,25 @@ Join WKS01 to the domain
 **The Domain is fully Set Up**
 
 
+***
+
+## Things I did not know/ Want to learn more about
+
+RSTAT tools
+
+RSTAT tools allow IT administrators to remotely manages different roles and features in Windows server from a different computer. You can't install RSAT on computers that are running Home or Standard editions of Windows. You can install it on Professional or Enterprise editions of the WIndows client operation system.
+
+sconfig
+
+this is a command that is used to launch the Server Configuration tools, which is a text based menu driven interface that can be used to manage core settings on a windows server. I kind of figured that that's what it is and used for but I never looked into it and its good to learn about the tools you use instead of just using them.
+
+Pros and cons of using Server Core compared to the GUI for AD
+
+* It is less resource intensive, lightweight and ideally suited for large datacenters and clouds
+* Smaller footprint which means smaller attack surface making it less vulnerable than it with desktop
+* Harder to learn, less user friendly, it requires a deep knowledge of PowerShell commands and CMD
+* Less familiar than just using Desktop
+
+Overall from my research its definitely better to use Server core because it has a smaller atack surface but the trade off is its harder to learn
+
 
