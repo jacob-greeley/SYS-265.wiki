@@ -23,7 +23,7 @@ This resource is designed to:
 ---
 ## Weekly Labs and Notes
 ### Week 1: Course Overview and Lab Prep
-* [[Lab 1-1: Creating VHD]]
+* [[Initial Setup Lab]]
 
 ---
 ## About This Wiki
