@@ -7,7 +7,8 @@ This lab is a basic set up for future labs ahead of me, there is not a lot new t
 ***
 
 ## Steps In Order
-Part 1: FW01 - pfSense Configuration
+
+###Part 1: FW01 - pfSense Configuration
 
 Deploy pfSense VM with two network adapters:
 
@@ -25,7 +26,7 @@ Disable IPv6 on both interfaces
 Disable DHCP on LAN
 Verify connectivity: ping google.com from pfSense shell (option 8)
 
-Part 2: WKS01 - Windows 11 Configuration
+###Part 2: WKS01 - Windows 11 Configuration
 
 First boot: Select "No" for "Connect Now to Save Time Later"
 Create local admin account: jacob
@@ -50,7 +51,7 @@ Uncheck "Block RFC1918 Private Networks"
 
 Verify: ping 10.0.5.2 and google.com from WKS01
 
-Part 3: AD01 - Server Core Domain Controller
+### Part 3: AD01 - Server Core Domain Controller
 
 Set new administrator password and document it
 Configure via sconfig:
@@ -70,7 +71,7 @@ Install-ADDSForest -DomainName "jacob.local"
 
 Reboot and verify domain admin login
 
-Part 4: MGMT01 - Management Server
+### Part 4: MGMT01 - Management Server
 
 Configure network adapter on SYS265-LAN
 Set updates to manual via sconfig
@@ -91,7 +92,7 @@ Group Policy Management
 
 Add AD01 to Server Manager's managed servers
 
-Part 5: Domain User Configuration
+### Part 5: Domain User Configuration
 
 Create domain users via AD Users and Computers:
 
@@ -101,7 +102,7 @@ jacob.greelet-adm (admin account)
 
 Add -adm account to Domain Admins group
 
-Part 6: DNS Configuration
+### Part 6: DNS Configuration
 
 Create Reverse Lookup Zone for 10.0.5.0/24 network
 Create A record for fw01-jacob → 10.0.5.2
@@ -113,7 +114,7 @@ mgmt01 (10.0.5.10)
 
 
 
-Part 7: Domain Join WKS01
+### Part 7: Domain Join WKS01
 
 Change WKS01 DNS to point to AD01 (10.0.5.5)
 Join WKS01 to the domain
