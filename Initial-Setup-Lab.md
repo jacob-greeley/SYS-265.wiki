@@ -8,7 +8,7 @@ This lab is a basic set up for future labs ahead of me, there is not a lot new t
 
 ## Steps In Order
 
-###Part 1: FW01 - pfSense Configuration
+### Part 1: FW01 - pfSense Configuration
 
 Deploy pfSense VM with two network adapters:
 
