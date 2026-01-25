@@ -25,6 +25,9 @@ This resource is designed to:
 ### Week 1: Course Overview and Lab Prep
 * [[Initial Setup Lab]]
 
+### Week 2: Network Management
+* [[Network Management Lab]]
+
 ---
 ## About This Wiki
 This wiki is maintained as part of my coursework for **SYS-265** at Champlain College. All content represents my personal learning journey and technical documentation efforts throughout the semester.
