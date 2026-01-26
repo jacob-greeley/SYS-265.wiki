@@ -113,8 +113,35 @@ gateway: 10.0.5.2
 
 ## Things I did not know 
 
+What is SNMP? Like I kinda know but not really
 
+It transmits management data between network devices on the application layer and is a protocol. its mainly used to maintain constant uptime and high bandwidth network operations. There's 5 main components, 1. SNMP manager (JKS), running on a central network host queries agents and receives responses for monitoring and configuration, 2 Managed devices devices like routers, switches, and printers contain SNMP agents that expose device status and metrics, 3. SNMP agents software on each device, collects local data and responds to manager requests with operational information, 4. TH Management Information Base (MIB) is a standardized database defining all available data objects, shared between agent and manager, 5, Object Identifiers (OIDs) uniquely address specific metrics in the MIB using hierarchical paths with scalar OIDs for single values and tabular OIDs for grouped data in tables
+
+What different kinds of SNMP traps are there?
+Generic traps:
+six standard traps:  coldStart, warmStart, linkDown, linkUP, authenticationFailure, and egpNeighborLoss
+
+enterprise traps: custom traps definded to send information about various objects in a managed device, usually manufacturers or IT vendors define enterprise specific traps to enable information  sending about specific objects in their devices.
+
+Is there something Like SNMP that does the same thing but could be more secure?
+
+I found a few different options:
+
+Streaming Telemetry (gNMI, NETCONF, OpenCongfig): Cisco/Juniper push real time data
+
+These repalce SNMP polling model with devices pushing real time data to collectors providing sub second updates and massive scalability.
+
+Prometheus: Open source metrics collections
+Open sources time series metric platform that pulls HTTP data from exporters rather than using SNMP directly.
+
+Netflow/sFlow/IPFIX: Flow analysis
+
+Netflow, sFlow, and IPFIX provide flow level visibility into network conversations rather than SNMP's device statistics.
 
 *** 
 
 ## Links Used
+
+[SNMP](https://www.fortinet.com/resources/cyberglossary/simple-network-management-protocol#:~:text=Simple%20Network%20Management%20Protocol%20(SNMP)%20is%20an%20application%2Dlayer,(TCP%2FIP)%20family.)
+[SNMP traps](https://www.solarwinds.com/resources/it-glossary/snmp-traps)
+[Alternatives to SNMP](https://www.quora.com/Are-there-any-alternatives-to-SNMP)
