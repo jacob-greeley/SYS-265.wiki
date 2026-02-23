@@ -70,7 +70,7 @@ sudo usermod -aG sudo deployer
 
 #### Configure Passwordless Sudo for Deployer
 ```bash
-sudo nano /etc/sudoers.d/sys265
+sudo vi /etc/sudoers.d/sys265
 ```
 Add:
 ```
@@ -134,7 +134,7 @@ sudo passwd deployer
 
 #### Configure Passwordless Sudo
 ```bash
-sudo nano /etc/sudoers.d/sys265
+sudo vi /etc/sudoers.d/sys265
 ```
 Add:
 ```
@@ -179,7 +179,7 @@ mkdir -p ~/ansible/roles
 cd ~/ansible
 
 # Create inventory file
-nano inventory.txt
+vi inventory.txt
 ```
 
 Inventory file content:
@@ -198,7 +198,7 @@ ansible_shell_executable=None
 
 ```bash
 # Create ansible.cfg
-nano ~/ansible/ansible.cfg
+vi ~/ansible/ansible.cfg
 ```
 ```
 [defaults]
@@ -285,7 +285,7 @@ ansible windows -i inventory.txt -m ansible.windows.win_ping -u jacob.greeley-ad
 > The original semuadmin.webmin Galaxy role is deprecated. This is a custom replacement playbook.
 
 ```bash
-nano ~/ansible/roles/webmin.yml
+vi ~/ansible/roles/webmin.yml
 ```
 
 Playbook content — [webmin.yml](roles/webmin.yml)
@@ -302,7 +302,7 @@ Access Webmin at `https://ansible02-jacob:10000` from mgmt01 browser, login as r
 ### Part 7: Apache Playbook (ansible01-jacob)
 
 ```bash
-nano ~/ansible/roles/apache.yml
+vi ~/ansible/roles/apache.yml
 ```
 
 Playbook content — [apache.yml](roles/apache.yml)
@@ -319,7 +319,7 @@ Verify by browsing to `http://ansible01-jacob` from mgmt01.
 ### Part 8: Windows Software Deployment via Chocolatey
 
 ```bash
-nano ~/ansible/roles/windows_software.yml
+vi ~/ansible/roles/windows_software.yml
 ```
 
 Playbook content — [windows_software.yml](roles/windows_software.yml)
