@@ -34,6 +34,9 @@ This resource is designed to:
 ### Week 6: Git & Linux SSH Script
 * [[Git & Linux SSH Script Lab]]
 
+### Week 7: Ansible 
+* [[Ansible Lab]]
+
 
 
 ---
