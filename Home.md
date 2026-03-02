@@ -37,6 +37,8 @@ This resource is designed to:
 ### Week 7: Ansible 
 * [[Ansible Lab]]
 
+### Week 8: AD GPO
+* [[AD GPO Lab]]
 
 
 ---
