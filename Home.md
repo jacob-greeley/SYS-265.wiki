@@ -40,6 +40,9 @@ This resource is designed to:
 ### Week 8: AD GPO
 * [[AD GPO Lab]]
 
+### Week 9: AI with DevOps
+
+* [[AI with DevOps Assignment]]
 
 ---
 ## About This Wiki
