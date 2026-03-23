@@ -44,6 +44,9 @@ This resource is designed to:
 
 * [[AI with DevOps Assignment]]
 
+### Week ???: CA
+* [[CA LAB]]
+
 ---
 ## About This Wiki
 This wiki is maintained as part of my coursework for **SYS-265** at Champlain College. All content represents my personal learning journey and technical documentation efforts throughout the semester.
